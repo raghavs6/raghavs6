@@ -4,9 +4,12 @@ Hello, I am Raghav Senthilkumar, a CS student @ UW-Madison interested in Distrib
 
 ### Currently
 - Studying CS @ UW-Madison
-- Researching Reliability issues in large-scale distributed systems @ UVA
-- Researching distributed protocols and system correctness @ NYU
-- Exploring distributed systems and ML infra
+- Building projects Contributing to Open Source
+- Exploring distributed systems and infra
+
+### Previously 
+- Researched Reliability issues in large-scale distributed systems @ UVA
+- Researched distributed protocols and system correctness @ NYU
 
 ### Reach me
 - 📫 raghav.senthilkumar@wisc.edu
