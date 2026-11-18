@@ -4,7 +4,7 @@ Hello, I am Raghav Senthilkumar, a CS student @ UW-Madison interested in Distrib
 
 ### Currently
 - Studying CS @ UW-Madison
-- Building projects Contributing to Open Source
+- Building projects & contributing to Open Source Software
 - Exploring distributed systems and infra
 
 ### Previously 
